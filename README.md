@@ -1,20 +1,38 @@
-<img src="./forest.svg" width="100%" alt="Hi, I’m ALT-s25 · 北京林业大学计算机专业学生 · CS student at Beijing Forestry University">
+<img src="./after-hours.png" width="100%" alt="ALT-s25 · After Hours Code Club · 深夜编程社">
 
-我在学习后端开发，也在探索 AI 智能体。接下来，我想把两者用在自己做的全栈应用里。
+<p align="center"><b>北京林业大学 · 计算机专业学生</b><br>
+CS student at Beijing Forestry University</p>
 
-I’m learning backend development and exploring AI agents. My next goal is to bring them together in a full-stack app.
+课后我在学后端开发，也在琢磨怎么让 AI 智能体用好工具。下一站，独立做一个从界面到服务端都能跑通的 AI 应用。
 
-## 知序 · Zhixu
+After class, I study backend development and experiment with how AI agents use tools. Next up, building a full-stack AI app of my own.
 
-昨天读到哪儿了？今天该练什么？我们把学习地图、笔记和算法练习放在同一个工作区，方便接着上次的进度学下去。
+## ✦ 知序 · Zhixu
 
-My team and I built Zhixu to bring learning maps, notes, and algorithm practice together so you can pick up where you left off.
+[**进入学习空间 ↗**](https://zhixu-alt.cn/)　·　[**Project overview ↗**](https://github.com/ALT-s25/zhixu-showcase)
 
-**Vue 3 · TypeScript · Java · Spring Boot**
+「我记得我学过这道题……可笔记放哪儿了？」
 
-[在线体验 · Try Zhixu](https://zhixu-alt.cn/)　／　[项目介绍 · Project overview](https://github.com/ALT-s25/zhixu-showcase)
+*“I’ve solved this one before. Now where did I put those notes?”*
 
-## 贡献足迹 · Contribution trail
+<a href="https://zhixu-alt.cn/"><img width="100%" src="./star.png" alt="小星从笔记堆里钻出来，把知识点连成地图，终于找回了那颗星。A little robot cat maps its scattered notes and finds its star."></a>
+
+我和队友把学习地图、笔记和算法练习放进了知序。下次卡在一道题上，就能顺着知识点找回当时的思路。
+
+My team and I built Zhixu to keep learning maps, notes and coding practice together. When a problem stumps you, follow the map back to your earlier ideas.
+
+<p align="center"><code>Vue 3</code>　<code>TypeScript</code>　✦　<code>Java</code>　<code>Spring Boot</code></p>
+
+<details>
+<summary>🐾 隐藏剧情 · Who’s the little robot?</summary>
+
+它叫小星，深夜编程社唯一一个能在键盘上睡觉还不耽误写代码的社员。
+
+Meet Pip, the only club member who can nap on the keyboard and still write code.
+
+</details>
+
+## 🎮 每日存档 · Commit arcade
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALT-s25/ALT-s25/gh-pages/github-contribution-grid-snake-dark.svg">

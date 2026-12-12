@@ -9,13 +9,13 @@ After class, I study backend development and experiment with how AI agents use t
 
 ## ✦ 知序 · Zhixu
 
-[**进入学习空间 ↗**](https://zhixu-alt.cn/)　·　[**Project overview ↗**](https://github.com/ALT-s25/zhixu-showcase)
+[**免登录体验 · Live demo ↗**](https://alt-s25.github.io/zhixu-showcase/)　·　[**Project overview ↗**](https://github.com/ALT-s25/zhixu-showcase)
 
 「我记得我学过这道题……可笔记放哪儿了？」
 
 *“I’ve solved this one before. Now where did I put those notes?”*
 
-<a href="https://zhixu-alt.cn/"><img width="100%" src="./star.png" alt="小星从笔记堆里钻出来，把知识点连成地图，终于找回了那颗星。A little robot cat maps its scattered notes and finds its star."></a>
+<a href="https://alt-s25.github.io/zhixu-showcase/#map"><img width="100%" src="./star.png" alt="小星从笔记堆里钻出来，把知识点连成地图，终于找回了那颗星。A little robot cat maps its scattered notes and finds its star."></a>
 
 我和队友把学习地图、笔记和算法练习放进了知序。下次卡在一道题上，就能顺着知识点找回当时的思路。
 

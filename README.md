@@ -7,9 +7,9 @@
   Hi, I’m alt, a computer science student at Beijing Forestry University.
 </p>
 
-我在学 Java 后端和 AI 智能体。最近想试试，能不能让智能体读懂一周的错题，帮我排出下周的复习计划？
+我在学 Java 后端和 AI 智能体，想做一个自己从前端写到后端的 AI 应用。第一步，试着把一周的错题变成下周的复习计划。
 
-I’m learning Java backend development and exploring AI agents. Could an agent turn the problems I missed this week into a study plan for the next one?
+I’m learning Java backend development and exploring AI agents. My next full-stack project idea is an agent that turns this week’s mistakes into next week’s study plan.
 
 ## ✦ 知序 · Zhixu
 
@@ -27,7 +27,10 @@ My team and I built a study workspace. Pick a line in a note, ask for both a cod
   <a href="https://alt-s25.github.io/zhixu-showcase/#planner">③ 安排复习 · Plan</a>
 </p>
 
-<p align="center"><sub>演示使用示例数据和预设回答 · Sample data and scripted replies</sub></p>
+<p align="center">
+  <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code>　✦　<code>Vue 3</code> <code>TypeScript</code><br>
+  <sub>演示使用示例数据和预设回答 · Sample data and scripted replies</sub>
+</p>
 
 <details>
 <summary>🐾 小星的隐藏关卡 · Pip’s bonus round</summary>

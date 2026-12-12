@@ -22,13 +22,13 @@ jobs:
         with:
           github_user_name: ALT-s25
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#1065cd&color_dots=#f0ecff,#b2a4ff,#9061ec,#ef4ba4,#ffa01e
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#56e5ff&color_dots=#212541,#484ba0,#9366ff,#fa5dc1,#ffe269
 
-      - name: Publish assets to output branch
+      - name: Publish to the branch used by the profile
         uses: crazy-max/ghaction-github-pages@v4
         with:
           build_dir: dist
-          branch: output
+          target_branch: gh-pages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

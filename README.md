@@ -1,13 +1,16 @@
-<p align="center">
-  <a href="https://alt-s25.github.io/zhixu-showcase/#map"><img width="100%" src="./after-hours.png" alt="ALT-s25 · 深夜编程社 · After Hours Code Club — 打开知序 AI 对话地图"></a>
-</p>
+<a href="https://github.com/ALT-s25/ALT-s25/blob/main/SCENES.md">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALT-s25/ALT-s25/main/art/studio.svg">
+    <img width="100%" src="./art/rooftop.svg" alt="ALT-s25 · Code / Life · 戴着耳机的狼尾短发女生。点击查看蓝调天台和雨夜工作室。View both animated covers.">
+  </picture>
+</a>
 
 <p align="center">
   <b>你好，我是 alt，来自北京林业大学的计算机专业学生。</b><br>
   Hi, I’m alt, a computer science student at Beijing Forestry University.
 </p>
 
-我在学 Java 后端和 AI 智能体，想做一个自己从前端写到后端的 AI 应用。第一步，试着把一周的错题变成下周的复习计划。
+我在学 Java 后端，也在探索 AI 智能体。接下来想做一个全栈应用，让智能体把这周的错题排进下周的复习计划。
 
 I’m learning Java backend development and exploring AI agents. My next full-stack project idea is an agent that turns this week’s mistakes into next week’s study plan.
 
@@ -15,11 +18,16 @@ I’m learning Java backend development and exploring AI agents. My next full-st
 
 **[▶ 免登录体验 · Try the demo](https://alt-s25.github.io/zhixu-showcase/)**　 ·　[项目介绍 · Overview](https://github.com/ALT-s25/zhixu-showcase)　 ·　[分支原理 · How it works](https://github.com/ALT-s25/zhixu-showcase/blob/main/BRANCHES.md)
 
-我和队友做了一个学习空间。读笔记时，遇到一句没看懂的话，可以同时追问「代码怎么写」和「能打个比方吗」，再沿着其中一条线继续问。
+**知序是我独立开发的学习空间。** 读到一句没看懂的笔记，我想先看看代码，再听个生活里的比方。在知序里，这两个问题可以从同一句话出发，沿着各自的分支继续聊。
 
-My team and I built a study workspace. Pick a line in a note, ask for both a code example and an analogy, then follow either thread.
+**I built Zhixu on my own.** When a line in my notes stumps me, I like to see the code and hear an everyday analogy. In Zhixu, I can start both conversations from that line and follow each one separately.
 
-<a href="https://alt-s25.github.io/zhixu-showcase/#map"><img width="100%" src="./star.png" alt="小星把散落的笔记连成一张地图。点击探索对话分支。Pip connects the notes. Open the conversation map."></a>
+<a href="https://alt-s25.github.io/zhixu-showcase/#map">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALT-s25/ALT-s25/main/art/branch-night.svg">
+    <img width="100%" src="./art/branch-day.svg" alt="从一条笔记分出 Java 示例和生活类比两条对话。点击打开知序对话地图。Explore the two threads.">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://alt-s25.github.io/zhixu-showcase/#notes">① 读笔记 · Read</a>　 → 　
@@ -33,7 +41,7 @@ My team and I built a study workspace. Pick a line in a note, ask for both a cod
 </p>
 
 <details>
-<summary>🐾 小星的隐藏关卡 · Pip’s bonus round</summary>
+<summary>☕ 课间小题 · A study break</summary>
 
 十个食堂窗口共用一台出票机。它卡住时，所有人一起反复按「重试」，队伍会变短吗？
 
@@ -49,7 +57,7 @@ Extra requests add load. Limit retries and stagger them. Find this branch in the
 </details>
 </details>
 
-## 🕹️ 深夜存档 · After-hours arcade
+## 🕹️ 提交轨迹 · Contribution trail
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALT-s25/ALT-s25/gh-pages/github-contribution-grid-snake-dark.svg">

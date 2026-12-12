@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="240" viewBox="0 0 1080 240" role="img" aria-labelledby="title desc">
+<title id="title">知序 · 从一段笔记分开追问 / Zhixu · Two threads from one note</title>
+<desc id="desc">读到下游服务响应变慢，可以选择看 Java 代码或听一个比方。Explore a Java example or an analogy for a slow downstream service.</desc>
+<defs><linearGradient id="note" x1="0" x2="1" y1="0" y2=".3"><stop stop-color="#ff6a46"/><stop offset="1" stop-color="#fc5032"/></linearGradient><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7.5" cy="7.5" r="1.25" fill="#666460" opacity=".52"/></pattern><path id="spark" d="M0-22C3-7 6-4 20 0 6 3 3 8 0 22-3 8-6 3-20 0-6-4-3-7 0-22Z"/></defs>
+<style>
+text{font-family:Inter,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.question{font-size:29px;font-weight:740;letter-spacing:.4px}.answer{font-size:21px;font-weight:500}
+.rail,.packet,.echo,.edge{fill:none;stroke:currentColor;stroke-linecap:round}
+.rail{stroke-width:4;opacity:.52}.packet{stroke-width:5;opacity:0;stroke-dasharray:14 100}
+.echo{stroke-width:2;opacity:0}.edge{stroke-width:2;opacity:.22}
+@media(prefers-reduced-motion:no-preference){
+.packet{animation:flow 5s linear infinite}.edge{animation:border 5s ease-in-out infinite}.arrow{animation:prompt 5s ease-in-out infinite}.echo{animation:echo 5s ease-out infinite}
+.second .packet,.second .edge,.second .arrow,.second .echo{animation-delay:-2.5s}
+.spark{animation:spin 2.5s cubic-bezier(.32,.04,.14,1) infinite}.source{animation:send 2.5s ease-in-out infinite}
+@keyframes flow{0%{stroke-dashoffset:14;opacity:0}3%,20%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}
+@keyframes border{0%,16%,53%,100%{opacity:.12}24%,38%{opacity:.95}}
+@keyframes prompt{0%,22%,44%,100%{transform:translateX(0)}32%{transform:translateX(4px)}}
+@keyframes echo{0%,21%{transform:scale(.94);opacity:0}24%{opacity:.75}43%,100%{transform:scale(1.46);opacity:0}}
+@keyframes spin{0%{transform:rotate(0)}25%,100%{transform:rotate(90deg)}}
+@keyframes send{0%,60%{transform:translateX(0);opacity:0}69%{opacity:1}95%,100%{transform:translateX(39px);opacity:0}}
+}</style>
+<rect x="1" y="1" width="1078" height="238" rx="24" fill="#131416" stroke="#333335" stroke-width="2"/>
+<rect x="12" y="11" width="1056" height="218" rx="17" fill="url(#dots)"/>
+<path d="M454 120H509" stroke="#fff1d6" stroke-width="4"/><circle class="source" cx="461" cy="120" r="5" fill="#fff3d9" opacity="0"/>
+<g class="route first" color="#ff5639">
+<path d="M508 120 C558 120 550 63 601 63 H638" class="rail"/>
+<path d="M508 120 C558 120 550 63 601 63 H638" class="packet" pathLength="100"/>
+<g transform="translate(636 15)">
+<rect x="1" y="4" width="410" height="96" rx="19" fill="#000000" opacity=".065"/>
+<rect width="410" height="96" rx="19" fill="#202124" stroke="#464549" stroke-width="1.5"/>
+<rect class="edge" x=".5" y=".5" width="409" height="95" rx="18.5"/>
+<circle cy="48" r="6.5" fill="currentColor" stroke="#131416" stroke-width="3"/>
+<g transform="translate(48 48)">
+<circle class="echo" r="25"/>
+<rect x="-27" y="-27" width="54" height="54" rx="16" fill="#42241e"/>
+<g fill="none" stroke="#ff7356" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><path d="M-9-8L-17 0-9 8 M9-8L17 0 9 8 M4-14L-4 14"/></g></g>
+<text x="94" y="43" class="question" fill="#fff5e2">Java 里怎么写？</text>
+<text x="94" y="73" class="answer" fill="#d8d2c6">Show me the Java code.</text>
+<g transform="translate(370 48)">
+<circle r="19" fill="#131416" stroke="#464549" stroke-width="1.25"/>
+<path class="arrow" d="M-7 0H7 M1-6L7 0 1 6" fill="none" stroke="#ff7356" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<path transform="translate(600 43)" d="M-8 0H8M-1-4L3 0-1 4" stroke="currentColor" fill="none" stroke-width="1.8" opacity=".62"/>
+</g>
+<g class="route second" color="#ffe2ae">
+<path d="M508 120 C558 120 550 177 601 177 H638" class="rail"/>
+<path d="M508 120 C558 120 550 177 601 177 H638" class="packet" pathLength="100"/>
+<g transform="translate(636 129)">
+<rect x="1" y="4" width="410" height="96" rx="19" fill="#000000" opacity=".065"/>
+<rect width="410" height="96" rx="19" fill="#202124" stroke="#464549" stroke-width="1.5"/>
+<rect class="edge" x=".5" y=".5" width="409" height="95" rx="18.5"/>
+<circle cy="48" r="6.5" fill="currentColor" stroke="#131416" stroke-width="3"/>
+<g transform="translate(48 48)">
+<circle class="echo" r="25"/>
+<rect x="-27" y="-27" width="54" height="54" rx="16" fill="#3b3428"/>
+<g fill="none" stroke="#ffe1a8" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round"><path d="M-14-3Q-14-13-1-13H2Q15-13 15-2T3 9H-2L-10 15V8Q-14 6-14-3Z"/><path d="M-6-2H-5 M0-2H1 M6-2H7" stroke-width="3.8"/></g></g>
+<text x="94" y="43" class="question" fill="#fff5e2">能打个比方吗？</text>
+<text x="94" y="73" class="answer" fill="#d8d2c6">Give me an analogy.</text>
+<g transform="translate(370 48)">
+<circle r="19" fill="#131416" stroke="#464549" stroke-width="1.25"/>
+<path class="arrow" d="M-7 0H7 M1-6L7 0 1 6" fill="none" stroke="#ffe1a8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<path transform="translate(600 197)" d="M-8 0H8M-1-4L3 0-1 4" stroke="currentColor" fill="none" stroke-width="1.8" opacity=".62"/>
+</g>
+<g transform="translate(508 120)"><circle r="25" fill="#131416"/><g class="spark"><use href="#spark" fill="#fff1d6"/></g><circle r="4" fill="#131416"/></g>
+<g transform="translate(34 40)"><rect y="5" width="424" height="160" rx="22" fill="#000000" opacity=".1"/><rect width="424" height="160" rx="22" fill="url(#note)"/><path d="M317 0H365L310 70H262Z M373 0H394L339 70H318Z" fill="#ffc594" opacity=".12"/><path d="M366 0H393L373 28H346Z M399 0H402Q407 0 410 1.5L391 28H379Z" fill="#fff3d9"/><g fill="none" stroke="#1e1516" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(29 22)"><path d="M3 1H16L22 7V25H3Z M15 1V8H22 M8 13H17 M8 18H14"/></g><text x="64" y="43" font-weight="700" font-size="20" fill="#1e1516">笔记</text><path d="M122 28L116 43" stroke="#1e1516" stroke-width="2" opacity=".7"/><text x="134" y="42" font-size="17" font-weight="750" letter-spacing="2.5" fill="#1e1516">NOTE</text><text x="29" y="94" font-size="34" font-weight="760" letter-spacing=".7" fill="#1e1516">下游服务响应变慢</text><text x="30" y="131" font-size="21" font-weight="500" fill="#351c19">A downstream service slows down.</text><circle cx="424" cy="80" r="8" fill="#1e1516" stroke="#fc5032" stroke-width="4"/></g>
+</svg>

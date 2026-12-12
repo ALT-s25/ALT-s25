@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: ALT-s25
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#1065cd&color_dots=#f0ecff,#b2a4ff,#9061ec,#ef4ba4,#ffa01e
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#56e5ff&color_dots=#212541,#484ba0,#9366ff,#fa5dc1,#ffe269
+            dist/github-contribution-grid-snake.svg?color_snake=#ed4527&color_dots=#e9eff7,#b2cdff,#74adff,#2469ea,#123691
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffebcd&color_dots=#242429,#57222a,#a12a2a,#e44538,#ff8667
 
       - name: Publish to the branch used by the profile
         uses: crazy-max/ghaction-github-pages@v4

@@ -57,6 +57,26 @@ Extra requests add load. Limit retries and stagger them. Find this branch in the
 </details>
 </details>
 
+## ✦ 更多作品 · More projects
+
+### 浏览器体验 · Open in your browser
+
+| 项目 · Project | 可以试试 · Try it | 入口 · Links |
+| --- | --- | --- |
+| 潮汐档案 · Tidal Archive | 探索五颗虚构行星，拍一张 4K 风景照 · Explore five planets in WebGL | [探索 · Explore](https://alt-s25.github.io/tidal-archive/) · [GitHub](https://github.com/ALT-s25/tidal-archive) |
+| GitGalaxy | 把 Git 提交记录变成星系，找到最忙的一天 · Visualize your Git history | [星图 · Demo](https://alt-s25.github.io/git-galaxy/) · [GitHub](https://github.com/ALT-s25/git-galaxy) |
+| DropKit | 在本地处理 JSON、Base64 和图片 · Convert text and images locally | [打开 · Open](https://alt-s25.github.io/drop-kit/) · [GitHub](https://github.com/ALT-s25/drop-kit) |
+
+### 本地工具 · Desktop tools
+
+| 项目 · Project | 用途 · What it does | Windows x64 |
+| --- | --- | --- |
+| [RepoLens](https://github.com/ALT-s25/repo-lens) | 画出 Python 模块依赖图 · Map Python imports | [发布页 · Releases](https://github.com/ALT-s25/repo-lens/releases/latest) |
+| [ReadmeCraft](https://github.com/ALT-s25/readme-craft) | 从项目目录生成 README 初稿 · Draft a README | [发布页 · Releases](https://github.com/ALT-s25/readme-craft/releases/latest) |
+| [PromptShelf](https://github.com/ALT-s25/prompt-shelf) | 整理可复用的提示词模板 · Manage prompt templates | [发布页 · Releases](https://github.com/ALT-s25/prompt-shelf/releases/latest) |
+| [EnvDoctor](https://github.com/ALT-s25/env-doctor) | 检查开发环境与 PATH · Check tools and PATH | [发布页 · Releases](https://github.com/ALT-s25/env-doctor/releases/latest) |
+| [PortPilot](https://github.com/ALT-s25/port-pilot) | 查看哪个进程占用了端口 · Identify TCP listeners | [发布页 · Releases](https://github.com/ALT-s25/port-pilot/releases/latest) |
+
 ## 🕹️ 提交轨迹 · Contribution trail
 
 <picture>

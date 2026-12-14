@@ -63,14 +63,18 @@ Extra requests add load. Limit retries and stagger them. Find this branch in the
 
 | 项目 · Project | 可以试试 · Try it | 入口 · Links |
 | --- | --- | --- |
+| Stillroom | 在 3D 书桌上读论文、画架构图 · Read and sketch in a 3D study room | [进入 · Open](https://alt-s25.github.io/stillroom/) · [GitHub](https://github.com/ALT-s25/stillroom) |
 | 潮汐档案 · Tidal Archive | 探索五颗虚构行星，拍一张 4K 风景照 · Explore five planets in WebGL | [探索 · Explore](https://alt-s25.github.io/tidal-archive/) · [GitHub](https://github.com/ALT-s25/tidal-archive) |
 | GitGalaxy | 把 Git 提交记录变成星系，找到最忙的一天 · Visualize your Git history | [星图 · Demo](https://alt-s25.github.io/git-galaxy/) · [GitHub](https://github.com/ALT-s25/git-galaxy) |
 | DropKit | 在本地处理 JSON、Base64 和图片 · Convert text and images locally | [打开 · Open](https://alt-s25.github.io/drop-kit/) · [GitHub](https://github.com/ALT-s25/drop-kit) |
 
-### 本地工具 · Desktop tools
+### 本地工具 · Run locally
 
-| 项目 · Project | 用途 · What it does | Windows x64 |
+| 项目 · Project | 用途 · What it does | 启动与下载 · Get started |
 | --- | --- | --- |
+| [ProjectLens](https://github.com/ALT-s25/ProjectLens) | 从接口追到数据库写入 · Trace a request through the code | [启动 · Setup](https://github.com/ALT-s25/ProjectLens#启动) |
+| [股海 · Stock Command Lab](https://github.com/ALT-s25/stock-command-lab) | 用历史行情回放查找和排序 · Visualize search and sorting algorithms | [启动 · Setup](https://github.com/ALT-s25/stock-command-lab#快速启动) |
+| [DevNest](https://github.com/ALT-s25/devnest) | 切换开发环境、启动本地服务 · Switch runtimes and launch services | [Windows x64](https://github.com/ALT-s25/devnest/releases/latest) |
 | [RepoLens](https://github.com/ALT-s25/repo-lens) | 画出 Python 模块依赖图 · Map Python imports | [发布页 · Releases](https://github.com/ALT-s25/repo-lens/releases/latest) |
 | [ReadmeCraft](https://github.com/ALT-s25/readme-craft) | 从项目目录生成 README 初稿 · Draft a README | [发布页 · Releases](https://github.com/ALT-s25/readme-craft/releases/latest) |
 | [PromptShelf](https://github.com/ALT-s25/prompt-shelf) | 整理可复用的提示词模板 · Manage prompt templates | [发布页 · Releases](https://github.com/ALT-s25/prompt-shelf/releases/latest) |

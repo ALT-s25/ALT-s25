@@ -6,21 +6,44 @@
 </a>
 
 <p align="center">
-  <b>你好，我是 alt，来自北京林业大学的计算机专业学生。</b><br>
-  Hi, I’m alt, a computer science student at Beijing Forestry University.
+  <b>你好，我是 alt。</b> 北京林业大学 · 计算机专业<br>
+  在学 Java 和 Spring Boot，也在摸索 AI Agent。<br>
+  <sub>CS student at Beijing Forestry University · Learning Java backend development and exploring AI agents.</sub>
 </p>
 
-我在学 Java 后端，也在探索 AI 智能体。接下来想做一个全栈应用，让智能体把这周的错题排进下周的复习计划。
+我有点好奇，查找一只股票要走多少步？如果每次 Git 提交都是一颗星，一年下来会是什么样子？
 
-I’m learning Java backend development and exploring AI agents. My next full-stack project idea is an agent that turns this week’s mistakes into next week’s study plan.
+下面是我用 AI 辅助开发的小实验和工具。
 
-## ✦ 知序 · Zhixu
+## 代码实验 · Code experiments
 
-**[▶ 免登录体验 · Try the demo](https://alt-s25.github.io/zhixu-showcase/)**　 ·　[项目介绍 · Overview](https://github.com/ALT-s25/zhixu-showcase)　 ·　[分支原理 · How it works](https://github.com/ALT-s25/zhixu-showcase/blob/main/BRANCHES.md)
+**[股海](https://github.com/ALT-s25/stock-command-lab)**　`Java` `Spring Boot` `WebAssembly`<br>
+选一只股票，逐步回放不同查找算法访问的节点，再对照源码看它们为什么走了不同的路。<br>
+[本地启动](https://github.com/ALT-s25/stock-command-lab#快速启动) · [演示路线](https://github.com/ALT-s25/stock-command-lab#演示路线)
 
-**知序是我独立开发的学习空间。** 读到一句没看懂的笔记，我想先看看代码，再听个生活里的比方。在知序里，这两个问题可以从同一句话出发，沿着各自的分支继续聊。
+**[ProjectLens](https://github.com/ALT-s25/ProjectLens)**　`Node.js` `SQLite` `ast-grep`<br>
+从一条 API 路由出发，静态推演代码如何走到数据库写入。想让 DeepSeek 帮忙读代码，可以先检查、删改要发送的片段。<br>
+[本地启动](https://github.com/ALT-s25/ProjectLens#启动)
 
-**I built Zhixu on my own.** When a line in my notes stumps me, I like to see the code and hear an everyday analogy. In Zhixu, I can start both conversations from that line and follow each one separately.
+## 打开就能玩 · In the browser
+
+| 直接体验 | 可以试试 |
+| :--- | :--- |
+| [Stillroom](https://alt-s25.github.io/stillroom/) | 按 `L` 在六层工作室里换个楼层，搭一张架构图，看看它怎么跑　[仓库](https://github.com/ALT-s25/stillroom) |
+| [潮汐档案](https://alt-s25.github.io/tidal-archive/) | 去五颗虚构行星上拍一张 4K 风景照　[仓库](https://github.com/ALT-s25/tidal-archive) |
+| [GitGalaxy](https://alt-s25.github.io/git-galaxy/) | 把 Git 提交日期画成星系，找出最忙的那一天　[仓库](https://github.com/ALT-s25/git-galaxy) |
+| [知序](https://alt-s25.github.io/zhixu-showcase/#map) | 从同一段笔记岔开两条对话。演示使用示例数据和预设回答　[仓库](https://github.com/ALT-s25/zhixu-showcase) |
+| [DropKit](https://alt-s25.github.io/drop-kit/) | 在浏览器本地整理 JSON、转换 Base64、缩放图片　[仓库](https://github.com/ALT-s25/drop-kit) |
+
+<details>
+<summary>课间小题 · 十个食堂窗口，一台出票机</summary>
+
+十个窗口共用一台出票机。它卡住时，所有人一起反复按「重试」，队伍会变短吗？
+
+<details>
+<summary>看看答案和知序里的两条分支</summary>
+
+多出来的请求会让出票机更忙。可以先限制重试次数，把重试时间错开。同一个问题，沿着代码和食堂的例子各走一遍。
 
 <a href="https://alt-s25.github.io/zhixu-showcase/#map">
   <picture>
@@ -29,59 +52,23 @@ I’m learning Java backend development and exploring AI agents. My next full-st
   </picture>
 </a>
 
-<p align="center">
-  <a href="https://alt-s25.github.io/zhixu-showcase/#notes">① 读笔记 · Read</a>　 → 　
-  <a href="https://alt-s25.github.io/zhixu-showcase/#map"><b>② 分支追问 · Explore</b></a>　 → 　
-  <a href="https://alt-s25.github.io/zhixu-showcase/#planner">③ 安排复习 · Plan</a>
-</p>
-
-<p align="center">
-  <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code>　✦　<code>Vue 3</code> <code>TypeScript</code><br>
-  <sub>演示使用示例数据和预设回答 · Sample data and scripted replies</sub>
-</p>
-
-<details>
-<summary>☕ 课间小题 · A study break</summary>
-
-十个食堂窗口共用一台出票机。它卡住时，所有人一起反复按「重试」，队伍会变短吗？
-
-Ten cafeteria counters share a single ticket printer. If it jams and everyone keeps pressing retry, will the line get shorter?
-
-<details>
-<summary>查看答案 · Reveal</summary>
-
-多出来的请求会让出票机更忙。可以先限制重试次数，把重试时间错开。试试在[对话地图](https://alt-s25.github.io/zhixu-showcase/#map)中找到这条分支。
-
-Extra requests add load. Limit retries and stagger them. Find this branch in the [conversation map](https://alt-s25.github.io/zhixu-showcase/#map).
+[读笔记](https://alt-s25.github.io/zhixu-showcase/#notes) · [打开对话地图](https://alt-s25.github.io/zhixu-showcase/#map) · [安排复习](https://alt-s25.github.io/zhixu-showcase/#planner) · [分支原理](https://github.com/ALT-s25/zhixu-showcase/blob/main/BRANCHES.md)
 
 </details>
 </details>
 
-## ✦ 更多作品 · More projects
+## 本地工具 · Local tools
 
-### 浏览器体验 · Open in your browser
+| 工具 | 用途 | 下载 |
+| :--- | :--- | :--- |
+| [DevNest](https://github.com/ALT-s25/devnest) | 按项目切换 JDK、Python、Node.js，启动本地服务 | [Windows](https://github.com/ALT-s25/devnest/releases/latest) |
+| [EnvDoctor](https://github.com/ALT-s25/env-doctor) | 检查工具版本，找出重复或失效的 PATH 目录 | [发布页](https://github.com/ALT-s25/env-doctor/releases/latest) |
+| [PortPilot](https://github.com/ALT-s25/port-pilot) | 在 Windows 上查哪个进程占用了 TCP 端口 | [发布页](https://github.com/ALT-s25/port-pilot/releases/latest) |
+| [RepoLens](https://github.com/ALT-s25/repo-lens) | 从 Python 的 import 语句生成 Mermaid 依赖图 | [发布页](https://github.com/ALT-s25/repo-lens/releases/latest) |
+| [ReadmeCraft](https://github.com/ALT-s25/readme-craft) | 读取项目入口和依赖清单，生成 README 初稿 | [发布页](https://github.com/ALT-s25/readme-craft/releases/latest) |
+| [PromptShelf](https://github.com/ALT-s25/prompt-shelf) | 在本地搜索提示词模板，填入变量后复用 | [发布页](https://github.com/ALT-s25/prompt-shelf/releases/latest) |
 
-| 项目 · Project | 可以试试 · Try it | 入口 · Links |
-| --- | --- | --- |
-| Stillroom | 在 3D 书桌上读论文、画架构图 · Read and sketch in a 3D study room | [进入 · Open](https://alt-s25.github.io/stillroom/) · [GitHub](https://github.com/ALT-s25/stillroom) |
-| 潮汐档案 · Tidal Archive | 探索五颗虚构行星，拍一张 4K 风景照 · Explore five planets in WebGL | [探索 · Explore](https://alt-s25.github.io/tidal-archive/) · [GitHub](https://github.com/ALT-s25/tidal-archive) |
-| GitGalaxy | 把 Git 提交记录变成星系，找到最忙的一天 · Visualize your Git history | [星图 · Demo](https://alt-s25.github.io/git-galaxy/) · [GitHub](https://github.com/ALT-s25/git-galaxy) |
-| DropKit | 在本地处理 JSON、Base64 和图片 · Convert text and images locally | [打开 · Open](https://alt-s25.github.io/drop-kit/) · [GitHub](https://github.com/ALT-s25/drop-kit) |
-
-### 本地工具 · Run locally
-
-| 项目 · Project | 用途 · What it does | 启动与下载 · Get started |
-| --- | --- | --- |
-| [ProjectLens](https://github.com/ALT-s25/ProjectLens) | 从接口追到数据库写入 · Trace a request through the code | [启动 · Setup](https://github.com/ALT-s25/ProjectLens#启动) |
-| [股海 · Stock Command Lab](https://github.com/ALT-s25/stock-command-lab) | 用历史行情回放查找和排序 · Visualize search and sorting algorithms | [启动 · Setup](https://github.com/ALT-s25/stock-command-lab#快速启动) |
-| [DevNest](https://github.com/ALT-s25/devnest) | 切换开发环境、启动本地服务 · Switch runtimes and launch services | [Windows x64](https://github.com/ALT-s25/devnest/releases/latest) |
-| [RepoLens](https://github.com/ALT-s25/repo-lens) | 画出 Python 模块依赖图 · Map Python imports | [发布页 · Releases](https://github.com/ALT-s25/repo-lens/releases/latest) |
-| [ReadmeCraft](https://github.com/ALT-s25/readme-craft) | 从项目目录生成 README 初稿 · Draft a README | [发布页 · Releases](https://github.com/ALT-s25/readme-craft/releases/latest) |
-| [PromptShelf](https://github.com/ALT-s25/prompt-shelf) | 整理可复用的提示词模板 · Manage prompt templates | [发布页 · Releases](https://github.com/ALT-s25/prompt-shelf/releases/latest) |
-| [EnvDoctor](https://github.com/ALT-s25/env-doctor) | 检查开发环境与 PATH · Check tools and PATH | [发布页 · Releases](https://github.com/ALT-s25/env-doctor/releases/latest) |
-| [PortPilot](https://github.com/ALT-s25/port-pilot) | 查看哪个进程占用了端口 · Identify TCP listeners | [发布页 · Releases](https://github.com/ALT-s25/port-pilot/releases/latest) |
-
-## 🕹️ 提交轨迹 · Contribution trail
+## 提交轨迹 · Contribution trail
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALT-s25/ALT-s25/gh-pages/github-contribution-grid-snake-dark.svg">
